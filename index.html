@@ -104,6 +104,8 @@
             padding: 20px;
             display: grid;
             grid-template-columns: 64px 1fr;
+            /* Spare height from a taller neighbour goes under the text, not between title and text */
+            grid-template-rows: auto 1fr auto;
             gap: 4px 16px;
         }
 
@@ -111,6 +113,7 @@
             width: 64px;
             height: 64px;
             grid-row: span 2;
+            align-self: start;
         }
 
         h2 {
