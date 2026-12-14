@@ -42,5 +42,45 @@
         "color": "plum",
         "short": "12 of my favorite soups to make in the Instant Pot.",
         "about": "Twelve of my favorite soups to make in my Instant Pot. Stovetop versions also."
+    },
+    {
+        "slug": "tides",
+        "name": "Tide",
+        "color": "woad",
+        "website": false,
+        "short": "",
+        "about": "Your screen fills with water to the tide right now at a coast station you pick, with the next high and low."
+    },
+    {
+        "slug": "river",
+        "name": "River",
+        "color": "teal",
+        "website": false,
+        "short": "",
+        "about": "Any river, lake or creek in the U.S. as moving water, live from the USGS gauges, against every past year on this date."
+    },
+    {
+        "slug": "snow",
+        "name": "Snowpack",
+        "color": "green",
+        "website": false,
+        "short": "",
+        "about": "Snow piles up the screen to this winter's depth at a mountain snow station, with a line where it usually sits on this date."
+    },
+    {
+        "slug": "almanac",
+        "name": "Almanac",
+        "color": "ochre",
+        "website": false,
+        "short": "",
+        "about": "Tonight's moon and planets, the light left in the day and the days to the solstice, painted in ink over the Rogue Valley hills."
+    },
+    {
+        "slug": "sky",
+        "name": "Sky",
+        "color": "plum",
+        "website": false,
+        "short": "",
+        "about": "The planes and satellites over you right now, drawn as slow ink trails on paper."
     }
 ]

@@ -3,7 +3,10 @@
 The front page at https://mgilvryallen.github.io/, featuring the apps that live under it:
 [Drone](https://github.com/mgilvryallen/drone), [Tunes](https://github.com/mgilvryallen/tunes),
 [Theory](https://github.com/mgilvryallen/theory), [Little Guy](https://github.com/mgilvryallen/littleguy),
-[Gas](https://github.com/mgilvryallen/gas) and [Soup](https://github.com/mgilvryallen/soup).
+[Gas](https://github.com/mgilvryallen/gas), [Soup](https://github.com/mgilvryallen/soup),
+[Tide](https://github.com/mgilvryallen/tides), [River](https://github.com/mgilvryallen/river),
+[Snowpack](https://github.com/mgilvryallen/snow), [Almanac](https://github.com/mgilvryallen/almanac)
+and [Sky](https://github.com/mgilvryallen/sky).
 
 The list of apps is `apps.json`. To feature another app, add an entry there: its repo name
 (`slug`), its `name`, a `color` (rust, ochre, woad, plum, teal or green), and a fallback sentence
