@@ -47,40 +47,35 @@
         "slug": "tides",
         "name": "Tide",
         "color": "woad",
-        "website": false,
-        "short": "",
+        "short": "The tides at your favorite beach.",
         "about": "Your screen fills with water to the tide right now at a coast station you pick, with the next high and low."
     },
     {
         "slug": "river",
         "name": "River",
         "color": "teal",
-        "website": false,
-        "short": "",
+        "short": "A live visualization of the flow in any US waterway with a publicly accessible gauge.",
         "about": "Any river, lake or creek in the U.S. as moving water, live from the USGS gauges, against every past year on this date."
     },
     {
         "slug": "snow",
         "name": "Snowpack",
         "color": "green",
-        "website": false,
-        "short": "",
+        "short": "The snowpack on your mountain.",
         "about": "Snow piles up the screen to this winter's depth at a mountain snow station, with a line where it usually sits on this date."
     },
     {
         "slug": "almanac",
         "name": "Almanac",
         "color": "ochre",
-        "website": false,
-        "short": "",
+        "short": "A snapshot of the environment where you live.",
         "about": "Tonight's moon and planets, the light left in the day and the days to the solstice, painted in ink over the Rogue Valley hills."
     },
     {
         "slug": "sky",
         "name": "Sky",
         "color": "plum",
-        "website": false,
-        "short": "",
+        "short": "Planes and satellites above you right now, in slow ink trails.",
         "about": "The planes and satellites over you right now, drawn as slow ink trails on paper."
     }
 ]
