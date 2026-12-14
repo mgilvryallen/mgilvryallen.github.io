@@ -231,9 +231,9 @@
         // GitHub, its name, the color it wears, a fallback sentence about it). mgilvryallen.com reads
         // the same file for its Projects page, so adding an app there puts it in both places.
         // "hidden": true keeps an app off this page; "website": false keeps it off mgilvryallen.com.
-        // Each app describes itself: the line under its name is the description in its own
-        // manifest.webmanifest, read when the page opens, so it changes when the app does. about
-        // is only a fallback, shown until then or if the manifest can't be read.
+        // The line under each app's name is its short one-liner, the same one mgilvryallen.com
+        // shows. An app with no short line describes itself with the description in its own
+        // manifest.webmanifest, and about is the fallback until that is read.
         const COLORS = ['rust', 'ochre', 'woad', 'plum', 'teal', 'green'];
 
         function showApps(apps) {
@@ -256,14 +256,15 @@
                 card.querySelector('h2').textContent = name;
                 card.querySelector('.open').textContent = 'Open ' + name;
                 const line = card.querySelector('p');
-                line.textContent = app.about || '';
+                const short = typeof app.short === 'string' ? app.short.trim() : '';
+                line.textContent = short || app.about || '';
                 list.appendChild(card);
 
                 fetch(app.slug + '/manifest.webmanifest', { cache: 'no-cache' })
                     .then(response => response.ok ? response.json() : null)
                     .then(manifest => {
                         if (!manifest) return;
-                        if (typeof manifest.description === 'string' && manifest.description.trim()) line.textContent = manifest.description.trim();
+                        if (!short && typeof manifest.description === 'string' && manifest.description.trim()) line.textContent = manifest.description.trim();
                         // The app's own icon address, version and all, so a new icon shows here at once
                         const svg = Array.isArray(manifest.icons) && manifest.icons.find(icon => icon && icon.type === 'image/svg+xml' && typeof icon.src === 'string');
                         if (svg && /^[\w./?=&-]+$/.test(svg.src)) card.querySelector('img').src = `${app.slug}/${svg.src}`;
