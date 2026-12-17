@@ -5,8 +5,10 @@ The front page at https://mgilvryallen.github.io/, featuring the apps that live 
 [Theory](https://github.com/mgilvryallen/theory), [Little Guy](https://github.com/mgilvryallen/littleguy),
 [Gas](https://github.com/mgilvryallen/gas), [Soup](https://github.com/mgilvryallen/soup),
 [Tide](https://github.com/mgilvryallen/tides), [River](https://github.com/mgilvryallen/river),
-[Snowpack](https://github.com/mgilvryallen/snow), [Almanac](https://github.com/mgilvryallen/almanac)
-and [Sky](https://github.com/mgilvryallen/sky).
+[Snowpack](https://github.com/mgilvryallen/snow), [Almanac](https://github.com/mgilvryallen/almanac),
+[Sky](https://github.com/mgilvryallen/sky), [Air](https://github.com/mgilvryallen/air),
+[Birds](https://github.com/mgilvryallen/birds), [Bloom](https://github.com/mgilvryallen/bloom),
+[Night](https://github.com/mgilvryallen/night) and [Wind](https://github.com/mgilvryallen/wind).
 
 The list of apps is `apps.json`. To feature another app, add an entry there: its repo name
 (`slug`), its `name`, a `color` (rust, ochre, woad, plum, teal or green), and a fallback sentence

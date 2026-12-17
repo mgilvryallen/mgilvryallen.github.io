@@ -77,5 +77,40 @@
         "color": "plum",
         "short": "Planes and satellites above you right now, in slow ink trails.",
         "about": "The planes and satellites over you right now, drawn as slow ink trails on paper."
+    },
+    {
+        "slug": "air",
+        "name": "Air",
+        "color": "ochre",
+        "short": "The air quality where you are, drawn as haze over the hills.",
+        "about": "The air where you are as haze over the hills: crisp when it's clean, closing in and reddening the sun when there's smoke, with a plain warning when it turns unhealthy."
+    },
+    {
+        "slug": "birds",
+        "name": "Birds",
+        "color": "green",
+        "short": "Bird migration over you tonight, and who's arriving and leaving.",
+        "about": "Birds crossing the sky in step with migration where you are, with which ones are arriving, leaving and passing through now."
+    },
+    {
+        "slug": "bloom",
+        "name": "Bloom",
+        "color": "rust",
+        "short": "What's flowering near you this week.",
+        "about": "A meadow of what's flowering near you this week, grown from iNaturalist sightings, with buds for what's coming."
+    },
+    {
+        "slug": "night",
+        "name": "Night",
+        "color": "woad",
+        "short": "How many stars you'll see tonight, wherever you are.",
+        "about": "Tonight's sky over any place you pick: how many stars you'll see, with the planets, the Milky Way and meteor showers."
+    },
+    {
+        "slug": "wind",
+        "name": "Wind",
+        "color": "teal",
+        "short": "The wind where you are, drifting over the land.",
+        "about": "The wind where you are as lines of air drifting over a map of the land, with speed, gusts and direction through tomorrow."
     }
 ]
